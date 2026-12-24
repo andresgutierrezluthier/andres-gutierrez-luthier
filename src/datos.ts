@@ -5,11 +5,11 @@
 
 export const contacto = {
   whatsapp: '5493816072559', // para wa.me: 54 + 9 + 381 + número
-  telefono: '381 607-2559',
+  telefono: '3816 07-2559',
   instagram: 'https://www.instagram.com/andresgutierrezluthier/',
   usuario: '@andresgutierrezluthier',
   lugar: 'Tafí Viejo, Tucumán',
-  horario: ['Lunes a viernes de 9 a 18 h', 'Sábados de 10 a 13 h'],
+  horario: ['Lunes a viernes de 8 a 19 h', 'Sábados de 10 a 13 h'],
 }
 
 export const premio =
