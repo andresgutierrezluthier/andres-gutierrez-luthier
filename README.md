@@ -42,7 +42,9 @@ npm run fotos    # convierte fotos nuevas y actualiza sus medidas
 
 ## Publicar
 
-1. Crear el repositorio en GitHub y subir `main`.
-2. En *Settings → Pages*, elegir **GitHub Actions** como origen.
-3. Cada push a `main` publica solo.
-4. Con la dirección final, completar `og:url` y `og:image` en `index.html`.
+El sitio vive en https://andresgutierrezluthier.github.io/. Para que esa sea la
+dirección, el repositorio tiene que llamarse `andresgutierrezluthier.github.io`
+y pertenecer a la organización `andresgutierrezluthier`.
+
+En *Settings → Pages* el origen es **GitHub Actions**. Cada push a `main` publica
+solo. Si cambia la dirección, actualizar `og:url` y `og:image` en `index.html`.
