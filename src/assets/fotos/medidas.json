@@ -1,0 +1,58 @@
+{
+  "abanico": {
+    "ancho": 640,
+    "alto": 853
+  },
+  "barras": {
+    "ancho": 640,
+    "alto": 853
+  },
+  "concurso-clavijero": {
+    "ancho": 1000,
+    "alto": 1000
+  },
+  "concurso-frente": {
+    "ancho": 1000,
+    "alto": 1000
+  },
+  "fileteado": {
+    "ancho": 640,
+    "alto": 853
+  },
+  "maderas": {
+    "ancho": 1000,
+    "alto": 999
+  },
+  "mango-flameado": {
+    "ancho": 1000,
+    "alto": 1000
+  },
+  "mango-formon": {
+    "ancho": 640,
+    "alto": 853
+  },
+  "n20-fondo": {
+    "ancho": 1000,
+    "alto": 1332
+  },
+  "n20-frente": {
+    "ancho": 1000,
+    "alto": 1332
+  },
+  "n20-roseta": {
+    "ancho": 1000,
+    "alto": 1332
+  },
+  "secado": {
+    "ancho": 640,
+    "alto": 980
+  },
+  "taller-cuchillo": {
+    "ancho": 850,
+    "alto": 1003
+  },
+  "tapas": {
+    "ancho": 1000,
+    "alto": 1067
+  }
+}
